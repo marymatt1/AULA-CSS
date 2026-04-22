@@ -1,0 +1,35 @@
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    text-align: center;
+    color: blue;
+    background-color: black;
+}
+p{
+ font-size: 25px;
+
+}   
+
+.viver{
+    font-size: 20px;
+    color: rgb(197, 19, 165);
+    text-align: center;
+    background-color: black;
+}
+.terra{
+    font-size: 20px;
+    color: rgb(230, 142, 192);
+    text-align: center;
+    background-color: black;
+}
+
+.dorme{
+    font-size: 20px;
+    color: rgb(155, 42, 212);
+    text-align: center;
+    background-color: black;
+}
+.lula{
+      text-align: center;
+    font-size: 70px
+}

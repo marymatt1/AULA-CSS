@@ -1,0 +1,61 @@
+/* ESTILO GERAL */
+  *{
+     margin: 0%;
+     padding: 0%;
+     box-sizing: border-box;
+     font-family: "Barriecito", system-ui;
+  }
+
+    body {
+  background-color: black;
+  height: 100vh;
+    }
+intterfac {
+/* ESPAÇAMENTO NA LATERAL */
+
+  max-width: 1280px;
+  margin: auto 0;
+}
+/* ESTILO DO CABEÇALHO */
+header{
+    padding: 40px 4%;
+/* ESPAÇAMENTO EM CIMA */
+}
+header > intterface {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header a{
+    color: rgb(130, 102, 156);
+    text-decoration: none;
+    display:inline-block
+    transitio;
+/* DAR ZOOM QUANDO COLOCAR O MOUSE POR CIMA */
+}
+header a:hover{
+   color: rgb(151, 64, 231);
+   transform: scale(2.0)
+/* CUIDAR PRA NÃO COLOCAR MUITO PORQ ELE É GRANDE */
+/* NÃO FUNCIONA NO ELEMENTO LINK ENTÃO DEIXAMOS INLINE BLOCK OU OUTROS */
+}
+header nav ul {
+    list-style: none;
+}
+/* COLOCAR ALINHADO QUE N FUNCIONOU */
+header nav ul li {
+    display: inline block;
+    padding: 0 40px;
+}
+/* ESPAÇAMENTO ENTRE AS ABAS */
+header btn-contato button {
+   padding: 10px 100px;
+   font-size: 18px;
+   font-weight: 700;
+   background-color: rgb(152, 119, 184);
+   border: 0;
+   border-radius: 30px;
+   cursor: pointer;
+
+/* BOTÃO DE CONTATO QUE N FUNCIIONOU NADA TAMBEM ACHO QUE A TAG N FUNCIONOU */
+}

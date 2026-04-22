@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    background-color: rgb(0, 0, 0);
+    /* cor fundo */
+    color: rgb(32, 203, 81);
+    /* cor letra */
+    font-family: "Saira Stencil", sans-serif;
+}
+p{
+    font-weight: bold;
+    /* negrito,largura da fonte */
+    line-height: 200%;
+    /* espaçamento */
+    
+}
+span{
+    display: block;
+
+    font-style: italic;
+    /* tipo de fonte */
+    text-align: center;
+    /* alinhamento de texto */
+    text-align: center;
+    text-shadow: 5px 5px 5px rgb(255, 255, 255);
+}
+h1{ text-align: center;
+    text-shadow: 5px 5px 5px rgb(255, 255, 255);
+    /* sombra de texto */
+}

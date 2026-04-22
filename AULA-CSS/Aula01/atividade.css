@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Kablammo&display=swap');
+body{
+background-color: black;
+color: rgb(119, 119, 227);
+}
+
+.lua{
+    background-color: rgb(83, 100, 224);
+    color: rgb(205, 237, 89);
+    text-align: center;
+    text-shadow: 5px 5px 5px rgb(255, 255, 255);
+
+}
+    
+h4{
+    text-align: center;
+    color: rgb(205, 237, 89);
+    text-shadow: 5px 5px 5px rgb(255, 255, 255);
+   
+}
